@@ -39,41 +39,56 @@
 <local:MyCard Title="中华人民共和国新闻 · MAINLAND CHINA" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="20,24,20,18">
         <local:MyHint Theme="Blue" Text="中华人民共和国 · 综合新闻" />
-        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/cn.png"
-            Title="等待首次联网更新" Info="新华社 RSS · 工作流运行后自动填入最新新闻"
-            Type="Clickable" EventType="打开网页" EventData="https://www.xinhuanet.com/" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/cn.png" Title="微视频｜“新”在中国" Info="新华网·时政 · 新时代的中国，日新月异。" Type="Clickable" EventType="打开网页" EventData="http://www.news.cn/politics/2022-12/14/c_1129207254.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/cn.png" Title="疫情防控措施优化 各地复商复市进行时" Info="新华网·时政 · 近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。" Type="Clickable" EventType="打开网页" EventData="http://www.news.cn/politics/2022-12/14/c_1129207168.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/cn.png" Title="国家卫健委发布新冠病毒疫苗第二剂次加强免疫接种实施方案" Info="新华网·时政 · 为深入贯彻落实党中央、国务院决策部署，进一步做好新冠肺炎疫情应对工作，保障人民群众生命安全和身体健康，经研究，现提出新冠病毒疫苗第二剂次加强免疫接种实施方案。" Type="Clickable" EventType="打开网页" EventData="http://www.news.cn/politics/2022-12/14/c_1129207117.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/cn.png" Title="心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础病加重，何时需要去就医……【科学防疫小贴士】" Info="新华网·时政 · 心血管病患者如何做好防护避免被新冠病毒感染。一旦感染应该注意什么，基础病病情加重怎么办，如何评估是否需要去医院……北京安贞医院常务副院长周玉杰来解答。" Type="Clickable" EventType="打开网页" EventData="http://www.news.cn/politics/2022-12/14/c_1129207057.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/cn.png" Title="老年人现在打疫苗晚不晚？受基础病影响的能不能打？独居老人是否有必要接种？【科学防疫小贴士】" Info="新华网·时政 · 在目前新冠流行的情况下，建议没有完成接种的老年人尽快接种，尽快按照程序完成全程和加强免疫，使疫苗的保护作用得到更好发挥。" Type="Clickable" EventType="打开网页" EventData="http://www.news.cn/politics/2022-12/14/c_1129207047.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/cn.png" Title="为什么不再公布无症状感染者相关信息？中疾控专家解读" Info="新华网·时政 · 近日，我们接到群众对新冠肺炎疫情数据的有关疑问，现请中国疾控中心应急中心李群主任作出解答。" Type="Clickable" EventType="打开网页" EventData="http://www.news.cn/politics/2022-12/14/c_1129207083.htm" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="香港新闻 · HONG KONG" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="20,24,20,18">
         <local:MyHint Theme="Blue" Text="香港特别行政区 · 本地新闻" />
-        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/hk.png"
-            Title="等待首次联网更新" Info="香港电台 RSS · 本地新闻"
-            Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/hk.png" Title="海關於機場偵破三宗涉行李藏毒販毒案 拘三名從曼谷來港內地漢" Info="香港电台·本地 · 01-01 15:16 · 海關昨日及今日在機場偵破三宗涉及行李藏毒的販毒案件，檢獲共約18公斤懷疑大麻花，估計市值約390萬元，並分別拘捕三名從泰國曼谷來港的內地男子，其中兩人的手提行李，同時被檢獲一批未完稅香煙。 首宗案件涉及一名47歲男子，他被控一項販…" Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/component/k2/1883714-20270101.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/hk.png" Title="破邊洲段今約830人爽約 7宗執法涉擅闖封閉範圍及非法露營等" Info="香港电台·本地 · 01-01 13:06 · 漁護署表示，今日有大約2260人預約到訪萬宜水庫東壩破邊洲段，實際大約1430人到訪，約830人爽約，約530人在預約時段開始前24小時取消預約。截至下午5時，漁護署在西貢東郊野公園一共有7宗執法個案，包括擅闖封閉範圍、亂拋垃圾及…" Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/component/k2/1883711-20270101.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/hk.png" Title="紅磡新海濱大型無人機表演加入煙火效果 展示羚羊及舞獅圖案" Info="香港电台·本地 · 01-01 12:37 · 紅磡新海濱晚上舉行兩場大型無人機表演，分別在晚上8時及9時舉行，主題為「紫氣東來·盛世迎新」。5000架無人機在維港上空呈現「HONG KONG 2027.01.01」、「羊羊大吉 財運亨通」以及「慶祝香港回歸祖國30周年」的字句…" Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/component/k2/1883709-20270101.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/hk.png" Title="【重溫】2027年1月1日新聞天地" Info="香港电台·本地 · 01-01 11:32 · 詳盡報道本地時事、大中華消息、國際局勢等新聞，緊貼最新熱話。" Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/component/k2/1883703-20270101.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/hk.png" Title="中大醫院一男嬰在元旦零時零分出生" Info="香港电台·本地 · 01-01 11:29 · 一名男嬰在踏入2027年凌晨零時零分零秒，在中大醫院順產出生，是蔡先生夫婦的第三胎。父母取其名為「昊峯」，其中，「昊」字的意思為廣闊的晴空，期望兒子有廣闊胸襟和大格局，「峯」則代表性格穩重、沉實，遇到困難也迎難而上。 另外，東區醫…" Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/component/k2/1883702-20270101.htm" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/hk.png" Title="食環署巡視149個網購包裹阻街重點地點 發6張定額罰款通知書" Info="香港电台·本地 · 01-01 10:55 · 食環署今日起在全港18區，展開打擊網購包裹阻街的專項執法計劃「方圓行動」，分階段處理200多個重點地點。截至下午1時，行動首日率先巡視共149個地點，大部分地點沒有發現擺放包裹的情況，情況已有明顯改善，當中6個地點問題持續，已即時…" Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/component/k2/1883704-20270101.htm" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="澳门新闻 · MACAO" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="20,24,20,18">
         <local:MyHint Theme="Blue" Text="澳门特别行政区 · 新闻资讯" />
-        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/mo.png"
-            Title="等待首次联网更新" Info="澳门新闻局 RSS · 官方新闻资讯"
-            Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/mo.png" Title="避寒中心對外開放" Info="澳门新闻局 · 01-01 10:13 · 鑑於氣象局已發出黃色低溫提示，位於青洲東街34號青洲坊大廈E1的避寒中心於今（1）日傍晚6時至翌日早上8時對外開放，直至天氣回暖。中心內備有棉被、食物及飲品供避寒人士使用。 社會工作局呼籲市民關顧家中及獨居長者、長期病患者及體弱者…" Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/detail/zh-hant/N27AAPot6o" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/mo.png" Title="譚偉文：依託祖國支持 提質建設城市" Info="澳门新闻局 · 01-01 04:47 · 國家主席習近平在 2027 年新年賀詞中特別提及“中華兒女無論身在何方，血脈始終相連，祖國是港澳長期繁榮穩定的堅實依託”。中央港澳辦亦發表“港澳平”的文章，總結了香港實踐“一國兩制”取得的成就和經驗，寄語為強國建設、民族復興偉業作…" Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/detail/zh-hant/N27AA7XZGI" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/mo.png" Title="柯嵐：賀詞指引前進方向 實幹建設幸福澳門" Info="澳门新闻局 · 01-01 04:46 · 習近平主席的二〇二七年新年賀詞，回顧“十五五”開局之年的堅實步伐，描繪高質量發展和美好生活新圖景，字裡行間洋溢奮進力量、飽含民生溫度。賀詞強調“祖國是港澳長期繁榮穩定的堅實依託”，充分體現中央對澳門的關懷，為澳門的未來指明方向。中…" Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/detail/zh-hant/N27AAfnUPh" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/mo.png" Title="陳子勁：踔厲奮發築牢國安，篤行實幹護航發展" Info="澳门新闻局 · 01-01 04:46 · 履端於始，國家主席習近平在新年賀詞中向全國人民致以美好祝福的同時，提醒要堅守正路，走好新的長征路，感召中華兒女無論身在何方，血脈始終相連，祖國是港澳長期繁榮穩定的堅實依託。及後，中央港澳辦亦發文強調習主席的寄語為港澳的發展指明了前…" Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/detail/zh-hant/N27AAYdKcf" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/mo.png" Title="吳惠嫻：把握國家發展機遇 推動經濟向新向優" Info="澳门新闻局 · 01-01 04:44 · 國家主席習近平發表2027年新年賀詞，指出國家“十五五”規劃開局良好，經濟展現強大活力和韌性，高質量發展向新向優，並強調“祖國是港澳長期繁榮穩定的堅實依託”。中央港澳辦今（1）日上午發表題為《“三十而立” 更加堅定自信》的“港澳平…" Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/detail/zh-hant/N27AAPyHCV" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/mo.png" Title="黃少澤：守正創新，堅定自信，推動良政善治取得新成效" Info="澳门新闻局 · 01-01 04:43 · 習近平主席發表二Ｏ二七年新年賀詞，回顧國家在“十五五＂規劃開局之年社會經濟發展取得的重要成就，對新一年推動高質量發展、保障改善民生等重點工作提出總體要求和規劃部署。主席指出，祖國是港澳長期繁榮穩定的堅實依託，充分體現中央對澳門的殷…" Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/detail/zh-hant/N27AArAbGy" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="中国国民党新闻 · KUOMINTANG" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="20,24,20,18">
         <local:MyHint Theme="Blue" Text="中国国民党 · 相关公开报道" />
-        <local:MyListItem Margin="-5,5,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png"
-            Title="等待首次联网更新" Info="国民党相关新闻检索 · 自动筛选相关报道"
-            Type="Clickable" EventType="打开网页" EventData="https://www.kmt.org.tw/" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png" Title="線上申請進度查詢 - 中國國民黨全球資訊網" Info="国民党相关新闻 · 01-18 05:05 · 線上申請進度查詢 中國國民黨全球資訊網" Type="Clickable" EventType="打开网页" EventData="https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BYUxfWVlVRFpSb2JyM3Q1T1hERjExSWk3NHRvX3VER3NLNTVkU21QcFB6cGFLelc5OU85NWRBQ1RWOGw3ZVZlX2Myd2RjOUEy?oc=5" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png" Title="- 中國國民黨全球資訊網 KMT Official Website - 中國國民黨全球資訊網" Info="国民党相关新闻 · 04-24 04:01 · - 中國國民黨全球資訊網 KMT Official Website 中國國民黨全球資訊網" Type="Clickable" EventType="打开网页" EventData="https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MclZnaTdHdDAwUHpUSGxVNHllakEwYXVDdnRhSVMzeEtScVdfOHNoYVN0RWVGQ0tNc0dF?oc=5" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png" Title="川普言論意味美國對台政策重大轉變？ 陳以信質問賴清德、林佳龍：毫不知情就是完全狀況外刻意知情不報就是蓄意欺瞞國人 - 中國國民黨全球資訊網" Info="国民党相关新闻 · 12-29 04:03 · 川普言論意味美國對台政策重大轉變？ 陳以信質問賴清德、林佳龍：毫不知情就是完全狀況外刻意知情不報就是蓄意欺瞞國人 中國國民黨全球資訊網" Type="Clickable" EventType="打开网页" EventData="https://news.google.com/rss/articles/CBMiXEFVX3lxTE43dzdPX3lTM1dBRTk3OHlWOWF3VnNpRXFOdy1uejRJVG9SZnl4aVZTcVctMWhRVHZndC1DOTlyU05MSWJHRGJHNVltSkhpTVc2NEt0a29CNHVDcDRS?oc=5" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png" Title="陳以信批賴清德元旦談話：沒說的比說的還重要 五大問題避而不談 不見反省如何帶領台灣向前？ - 中國國民黨全球資訊網" Info="国民党相关新闻 · 01-01 02:20 · 陳以信批賴清德元旦談話：沒說的比說的還重要 五大問題避而不談 不見反省如何帶領台灣向前？ 中國國民黨全球資訊網" Type="Clickable" EventType="打开网页" EventData="https://news.google.com/rss/articles/CBMiWEFVX3lxTE95YVBOQThGOE1Fdm1xaXVRZWpDNVBLV0hxMzVVeFE1b0EyTUVfQmZndklCMTNpWVl1NzdLdUR2WFpXY0s5RDVydmlfR0NjSkNzSnp0WGk0YTY?oc=5" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png" Title="近46萬戶個資疑外洩陳以信要求政府主動通知受害民眾籲各地消保官協助集體求償免費換證不能取代損害賠償 - 中國國民黨全球資訊網" Info="国民党相关新闻 · 12-31 00:31 · 近46萬戶個資疑外洩陳以信要求政府主動通知受害民眾籲各地消保官協助集體求償免費換證不能取代損害賠償 中國國民黨全球資訊網" Type="Clickable" EventType="打开网页" EventData="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1leWJ4UWEzSTdROFZPVTRUQ2t2UjFOZFM4OFNGOHl0Y1JJV2Zja2FLTGVQbEgtazBUZml5WDhQM2xBaEw1MzBfT3M4MzR4WDg?oc=5" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png" Title="中華民國116年元旦升旗 鄭麗文主席許下新年八願 盼朝野和解、台海長久和平 - 中國國民黨全球資訊網" Info="国民党相关新闻 · 01-01 02:20 · 中華民國116年元旦升旗 鄭麗文主席許下新年八願 盼朝野和解、台海長久和平 中國國民黨全球資訊網" Type="Clickable" EventType="打开网页" EventData="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFRU50VDlsWHQweTNRWTlyaWNiNlp2OGgtNUNaU2EwN2JyQTJrM1M3ellPNXRsYjRhOVZtenpTbXp1SjdDN0pqN0huWFA1eWdi?oc=5" />
     </StackPanel>
 </local:MyCard>
 <local:MyCard Title="TAIWAN NEWS · 台湾新闻" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="20,24,20,18">
         <local:MyHint Theme="Blue" Text="台湾新闻 · 综合与社会资讯" />
-        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/tw.png"
-            Title="等待首次联网更新" Info="中央社 RSS / Taiwan News · 综合新闻"
-            Type="Clickable" EventType="打开网页" EventData="https://www.taiwannews.com.tw/" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/tw.png" Title="李雅萍離任前受訪 談台灣防衛借鏡以色列經驗" Info="中央社·政治 · 01-01 13:30 · （中央社台北1日電）駐以色列代表李雅萍在跨年前夕接受以國最大媒體「最新消息報」電子報（YNET）資深外交記者艾希納（Itamar Eichner）專訪，回顧任內台灣防衛從以色列借鏡的經驗，同時談及台灣對全球高科技供應鏈的重要性，已…" Type="Clickable" EventType="打开网页" EventData="https://www.cna.com.tw/news/aipl/202701010217.aspx" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/tw.png" Title="比利時台僑元旦升旗 謝志偉感謝心繫台灣齊祝福" Info="中央社·政治 · 01-01 12:54 · （中央社台北1日電）比利時台僑舉辦元旦升旗典禮，駐歐盟兼駐比利時代表處共襄盛舉，駐歐盟代表謝志偉致詞時感謝僑界一直以來的支持，並強調會持續深化台灣與歐洲夥伴的合作與交流。" Type="Clickable" EventType="打开网页" EventData="https://www.cna.com.tw/news/aipl/202701010215.aspx" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/tw.png" Title="顧立雄致祭宜陽艦殉職士官長張倍宙 關懷慰問家屬" Info="中央社·政治 · 01-01 12:52 · （中央社記者吳書緯台北1日電）海軍濟陽級宜陽艦去年12月18日在蘇澳軍港維修時，發生火警造成士官長張倍宙殉職，今天舉行公祭典禮。國防部長顧立雄率參謀總長梅家樹上將等國軍高階幹部赴靈堂致祭，向張倍宙表達崇高敬意，並慰問家屬。" Type="Clickable" EventType="打开网页" EventData="https://www.cna.com.tw/news/aipl/202701010214.aspx" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/tw.png" Title="歐盟關切中國侵擾台灣東部海域 吳釗燮：理應被點名譴責" Info="中央社·政治 · 01-01 12:27 · （中央社記者葉素萍、溫貴香台北1日電）歐盟今天針對中國近期在台灣以東海域的活動表達關切，指相關活動危及區域穩定及國際航運安全。國安會秘書長吳釗燮感謝歐盟發聲，並表示中國理應被點名譴責。" Type="Clickable" EventType="打开网页" EventData="https://www.cna.com.tw/news/aipl/202701010209.aspx" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/tw.png" Title="歐盟：反對片面改變台海現狀 中國近期活動恐危及區域穩定" Info="中央社·政治 · 01-01 11:42 · （中央社布魯塞爾1日綜合外電報導）歐盟外交事務發言人韋甘德今天表示，歐盟反對任何片面改變台灣海峽現狀的行動。" Type="Clickable" EventType="打开网页" EventData="https://www.cna.com.tw/news/aipl/202701010205.aspx" />
+        <local:MyListItem Margin="-5,3,-5,5" Logo="https://flagcdn.com/w80/tw.png" Title="總統元旦談話 藍籲回到九二共識、兩岸對話務實避戰" Info="中央社·政治 · 01-01 11:29 · （中央社記者王承中台北1日電）總統賴清德今天發表元旦談話，國民黨團書記長許宇甄表示，通篇談話裡「台灣」出現68次，「中華民國」僅出現2次，請民進黨理性面對「台灣不存在台獨問題」，回到「九二共識」基礎展開兩岸對話，方能替台海實質降溫…" Type="Clickable" EventType="打开网页" EventData="https://www.cna.com.tw/news/aipl/202701010202.aspx" />
     </StackPanel>
 </local:MyCard>
 <!-- NEWS_SECTIONS_END -->
