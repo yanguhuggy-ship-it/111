@@ -1,0 +1,88 @@
+<!-- 台湾特别行政区新闻快报 | PCL2 Custom.xaml
+     图片素材由用户提供，原图拆分为 assets/taiwan-sar-flag.png 与 assets/taiwan-sar-emblem.png
+     GitHub Actions 可定时从公开 RSS 更新本文件中的新闻条目。
+-->
+<local:MyCard Title="TAIWAN SAR · NEWS EXPRESS" Margin="0,0,0,15" CanSwap="False">
+    <StackPanel Margin="20,24,20,20">
+        <Grid Margin="0,0,0,16">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <local:MyImage Grid.Column="0" Width="100" Height="66" Margin="0,0,12,0"
+                Source="https://raw.githubusercontent.com/YOUR_GITHUB_NAME/ROC-Taiwan-SAR-News/main/assets/taiwan-sar-flag.png" />
+            <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="台湾特别行政区" FontSize="25" FontWeight="Bold" Foreground="#173A83" HorizontalAlignment="Center" />
+                <TextBlock Text="新闻快报" FontSize="23" FontWeight="Bold" Foreground="#173A83" HorizontalAlignment="Center" Margin="0,2,0,0" />
+                <TextBlock Text="TAIWAN SPECIAL ADMINISTRATIVE REGION · NEWS EXPRESS" FontSize="9" Foreground="#63769B" HorizontalAlignment="Center" Margin="0,5,0,0" />
+            </StackPanel>
+            <local:MyImage Grid.Column="2" Width="76" Height="76" Margin="12,0,0,0"
+                Source="https://raw.githubusercontent.com/YOUR_GITHUB_NAME/ROC-Taiwan-SAR-News/main/assets/taiwan-sar-emblem.png" />
+        </Grid>
+        <Border Height="3" Background="#173A83" Margin="0,0,0,12" />
+        <TextBlock Text="REGIONAL NEWS DESK  /  LIVE HEADLINES" FontSize="10" FontWeight="Bold" Foreground="#173A83" />
+        <TextBlock Text="关注两岸四地，汇集多元资讯。" FontSize="19" FontWeight="Bold" Margin="0,6,0,4" Foreground="#24344F" />
+        <TextBlock TextWrapping="Wrap" Foreground="#778196" FontSize="11"
+            Text="新闻标题、摘要、来源与发布时间来自公开新闻订阅。点击新闻条目可阅读媒体原文；不同媒体的报道角度可能不同，请以原始报道为准。" />
+        <StackPanel Orientation="Horizontal" Margin="0,13,0,0">
+            <local:MyButton Height="31" Padding="12,0,12,0" ColorType="Highlight"
+                Text="新华网" EventType="打开网页" EventData="https://www.xinhuanet.com/" />
+            <local:MyButton Height="31" Margin="7,0,0,0" Padding="12,0,12,0"
+                Text="香港电台" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/" />
+            <local:MyButton Height="31" Margin="7,0,0,0" Padding="12,0,12,0"
+                Text="澳门新闻局" EventType="打开网页" EventData="https://www.gcs.gov.mo/" />
+        </StackPanel>
+    </StackPanel>
+</local:MyCard>
+
+<!-- NEWS_SECTIONS_START -->
+<local:MyCard Title="中华人民共和国新闻 · MAINLAND CHINA" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="20,24,20,18">
+        <local:MyHint Theme="Blue" Text="中华人民共和国 · 综合新闻" />
+        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/cn.png"
+            Title="等待首次联网更新" Info="新华社 RSS · 工作流运行后自动填入最新新闻"
+            Type="Clickable" EventType="打开网页" EventData="https://www.xinhuanet.com/" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="香港新闻 · HONG KONG" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="20,24,20,18">
+        <local:MyHint Theme="Blue" Text="香港特别行政区 · 本地新闻" />
+        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/hk.png"
+            Title="等待首次联网更新" Info="香港电台 RSS · 本地新闻"
+            Type="Clickable" EventType="打开网页" EventData="https://news.rthk.hk/rthk/ch/" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="澳门新闻 · MACAO" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="20,24,20,18">
+        <local:MyHint Theme="Blue" Text="澳门特别行政区 · 新闻资讯" />
+        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/mo.png"
+            Title="等待首次联网更新" Info="澳门新闻局 RSS · 官方新闻资讯"
+            Type="Clickable" EventType="打开网页" EventData="https://www.gcs.gov.mo/" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="中国国民党新闻 · KUOMINTANG" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="20,24,20,18">
+        <local:MyHint Theme="Blue" Text="中国国民党 · 相关公开报道" />
+        <local:MyListItem Margin="-5,5,-5,5" Logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kuomintang_logo.svg/80px-Kuomintang_logo.svg.png"
+            Title="等待首次联网更新" Info="国民党相关新闻检索 · 自动筛选相关报道"
+            Type="Clickable" EventType="打开网页" EventData="https://www.kmt.org.tw/" />
+    </StackPanel>
+</local:MyCard>
+<local:MyCard Title="TAIWAN NEWS · 台湾新闻" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
+    <StackPanel Margin="20,24,20,18">
+        <local:MyHint Theme="Blue" Text="台湾新闻 · 综合与社会资讯" />
+        <local:MyListItem Margin="-5,5,-5,5" Logo="https://flagcdn.com/w80/tw.png"
+            Title="等待首次联网更新" Info="中央社 RSS / Taiwan News · 综合新闻"
+            Type="Clickable" EventType="打开网页" EventData="https://www.taiwannews.com.tw/" />
+    </StackPanel>
+</local:MyCard>
+<!-- NEWS_SECTIONS_END -->
+
+<local:MyCard Title="新闻来源与说明 · SOURCES" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
+    <StackPanel Margin="20,24,20,18">
+        <TextBlock Text="本页新闻来自公开 RSS 或公开新闻检索，显示标题、短摘要、媒体名称与原文链接。" TextWrapping="Wrap" FontSize="12" Foreground="#596579" />
+        <TextBlock Text="栏目筛选说明：国民党栏目优先收录以中国国民党为主题的公开报道；可在 update_news.py 中调整关键词过滤规则。其他新闻栏目按各自来源分类。" TextWrapping="Wrap" FontSize="11" Foreground="#7A8495" Margin="0,8,0,0" />
+        <TextBlock Text="新闻版权归原媒体所有。本页仅作个人新闻聚合入口，不转载新闻全文。" TextWrapping="Wrap" FontSize="10" Foreground="#8B93A1" Margin="0,8,0,0" />
+    </StackPanel>
+</local:MyCard>
