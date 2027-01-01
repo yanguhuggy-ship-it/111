@@ -11,14 +11,14 @@
                 <ColumnDefinition Width="Auto" />
             </Grid.ColumnDefinitions>
             <local:MyImage Grid.Column="0" Width="100" Height="66" Margin="0,0,12,0"
-                Source="https://raw.githubusercontent.com/YOUR_GITHUB_NAME/ROC-Taiwan-SAR-News/main/assets/taiwan-sar-flag.png" />
+                Source="https://raw.githubusercontent.com/yanguhuggy-ship-it/111/main/assets/taiwan-sar-flag.png" />
             <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">
                 <TextBlock Text="台湾特别行政区" FontSize="25" FontWeight="Bold" Foreground="#173A83" HorizontalAlignment="Center" />
                 <TextBlock Text="新闻快报" FontSize="23" FontWeight="Bold" Foreground="#173A83" HorizontalAlignment="Center" Margin="0,2,0,0" />
                 <TextBlock Text="TAIWAN SPECIAL ADMINISTRATIVE REGION · NEWS EXPRESS" FontSize="9" Foreground="#63769B" HorizontalAlignment="Center" Margin="0,5,0,0" />
             </StackPanel>
             <local:MyImage Grid.Column="2" Width="76" Height="76" Margin="12,0,0,0"
-                Source="https://raw.githubusercontent.com/YOUR_GITHUB_NAME/ROC-Taiwan-SAR-News/main/assets/taiwan-sar-emblem.png" />
+                Source="https://raw.githubusercontent.com/yanguhuggy-ship-it/111/main/assets/taiwan-sar-emblem.png" />
         </Grid>
         <Border Height="3" Background="#173A83" Margin="0,0,0,12" />
         <TextBlock Text="REGIONAL NEWS DESK  /  LIVE HEADLINES" FontSize="10" FontWeight="Bold" Foreground="#173A83" />
@@ -35,7 +35,6 @@
         </StackPanel>
     </StackPanel>
 </local:MyCard>
-
 <!-- NEWS_SECTIONS_START -->
 <local:MyCard Title="中华人民共和国新闻 · MAINLAND CHINA" Margin="0,0,0,15" CanSwap="True" IsSwapped="False">
     <StackPanel Margin="20,24,20,18">
@@ -78,7 +77,6 @@
     </StackPanel>
 </local:MyCard>
 <!-- NEWS_SECTIONS_END -->
-
 <local:MyCard Title="新闻来源与说明 · SOURCES" Margin="0,0,0,15" CanSwap="True" IsSwapped="True">
     <StackPanel Margin="20,24,20,18">
         <TextBlock Text="本页新闻来自公开 RSS 或公开新闻检索，显示标题、短摘要、媒体名称与原文链接。" TextWrapping="Wrap" FontSize="12" Foreground="#596579" />
